@@ -1,0 +1,264 @@
+{
+  "source_name": "invoice-0-4.pdf",
+  "source_type": "pdf",
+  "ocr_available": false,
+  "extraction_mode": "pdf-table",
+  "notes": [
+    "Recovered 3 table(s) directly from the PDF layout."
+  ],
+  "sheets": [
+    {
+      "name": "Page 1 Table 1",
+      "source": "pdfplumber",
+      "confidence": 0.92,
+      "notes": [
+        "Direct PDF table extraction."
+      ],
+      "headers": [
+        "SALESPERSON",
+        "P.O. NUMBER",
+        "TERMS"
+      ],
+      "rows": [
+        [
+          "Marianne de la Guillaume",
+          "BPXPO-00536",
+          "Due after 30 days"
+        ]
+      ],
+      "row_count": 1,
+      "column_count": 3
+    },
+    {
+      "name": "Page 1 Table 2",
+      "source": "pdfplumber",
+      "confidence": 0.92,
+      "notes": [
+        "Direct PDF table extraction."
+      ],
+      "headers": [
+        "QUANTITY",
+        "DESCRIPTION",
+        "UNIT PRICE",
+        "TOTAL"
+      ],
+      "rows": [
+        [
+          "10",
+          "Dextromethorphan polistirex BPXPN-00057",
+          "12.45",
+          "124.50"
+        ],
+        [
+          "25",
+          "Venlafaxine Hydrochloride BPXPN-00012",
+          "16.00",
+          "400.00"
+        ],
+        [
+          "25",
+          "Metoclopramide Hydrochloride (BPXPO-00537) BPXPN-00002",
+          "9.99",
+          "249.75"
+        ],
+        [
+          "10",
+          "Avobenzone, octinoxate (BPXPO-00538) BPXPN-00027",
+          "4.45",
+          "44.50"
+        ],
+        [
+          "10",
+          "Verapamil hydrochloride BPXPN-00066",
+          "7.89",
+          "78.90"
+        ],
+        [
+          "15",
+          "Tiagabine hydrochloride BPXPN-00017",
+          "10.25",
+          "153.75"
+        ],
+        [
+          "10",
+          "Ziprasidone hydrochloride (BPXPO-00537) BPXPN-00044",
+          "34.99",
+          "349.90"
+        ],
+        [
+          "10",
+          "Risperidone BPXPN-00023",
+          "34.99",
+          "349.90"
+        ],
+        [
+          "10",
+          "Metoprolol succinate BPXPN-00067",
+          "34.99",
+          "349.90"
+        ],
+        [
+          "10",
+          "Acetaminophen BPXPN-00045",
+          "34.99",
+          "349.90"
+        ],
+        [
+          "15",
+          "Sorafenib BPXPN-00018",
+          "16.00",
+          "240.00"
+        ],
+        [
+          "15",
+          "Telmisartan BPXPN-00022",
+          "9.99",
+          "149.85"
+        ],
+        [
+          "15",
+          "Famotidine BPXPN-00068",
+          "4.45",
+          "66.75"
+        ],
+        [
+          "15",
+          "Methylphenidate Hydrochloride BPXPN-00005",
+          "7.89",
+          "118.35"
+        ],
+        [
+          "100",
+          "Ibuprofen (BPXPO-00538)",
+          "0.99",
+          "99.00"
+        ]
+      ],
+      "row_count": 15,
+      "column_count": 4
+    },
+    {
+      "name": "Page 2 Table 1",
+      "source": "pdfplumber",
+      "confidence": 0.92,
+      "notes": [
+        "Direct PDF table extraction."
+      ],
+      "headers": [
+        "Column 1",
+        "BPXPN-00052",
+        "Column 3",
+        "Column 4"
+      ],
+      "rows": [
+        [
+          "15",
+          "Metformin Hydrochloride (BPXPO-00538) BPXPN-00046",
+          "2.15",
+          "32.25"
+        ],
+        [
+          "15",
+          "Avobenzone, Octisalate and Octocrylene BPXPN-00069",
+          "16.99",
+          "254.85"
+        ],
+        [
+          "10",
+          "Carisoprodol BPXPN-00070",
+          "34.99",
+          "349.90"
+        ],
+        [
+          "10",
+          "Losartan Potassium BPXPN-00047",
+          "34.99",
+          "349.90"
+        ],
+        [
+          "10",
+          "Pentazocine Hydrochloride and Naloxone Hydrochloride BPXPN-00051",
+          "34.99",
+          "349.90"
+        ],
+        [
+          "25",
+          "Omeprazole BPXPN-00071",
+          "9.99",
+          "249.75"
+        ],
+        [
+          "25",
+          "Losartan Potassium BPXPN-00019",
+          "4.45",
+          "111.25"
+        ],
+        [
+          "10",
+          "Saline BPXPN-00048",
+          "7.89",
+          "78.90"
+        ],
+        [
+          "25",
+          "Titanium dioxide BPXPN-00021",
+          "10.25",
+          "256.25"
+        ],
+        [
+          "25",
+          "Bicalutamide (BPXPO-00538) BPXPN-00049",
+          "2.15",
+          "53.75"
+        ],
+        [
+          "15",
+          "Ampicillin sodium BPXPN-00050",
+          "16.99",
+          "254.85"
+        ],
+        [
+          "15",
+          "Octinoxate, Titanium Dioxide, Octisalate BPXPN-00004",
+          "12.45",
+          "186.75"
+        ],
+        [
+          "25",
+          "Cavia porcellus hair and cavia porcellus skin BPXPN-00020",
+          "12.45",
+          "311.25"
+        ],
+        [
+          "",
+          "",
+          "",
+          "5964.50"
+        ],
+        [
+          "",
+          "",
+          "",
+          "596.45"
+        ],
+        [
+          "",
+          "",
+          "",
+          "50.00"
+        ],
+        [
+          "",
+          "",
+          "",
+          "6610.95"
+        ]
+      ],
+      "row_count": 17,
+      "column_count": 4
+    }
+  ],
+  "session_id": "8a21d44c9b71425a992443331766e873",
+  "created_at": "2026-04-09T10:41:36",
+  "file_path": "/Users/sainathreddy/Documents/Codex_test/sheetforge-converter/runtime/uploads/8a21d44c9b71425a992443331766e873-invoice-0-4.pdf"
+}

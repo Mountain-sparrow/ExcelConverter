@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SheetForge Converter</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">SheetForge Converter</p>
+          <h1>PDFs and screenshots into editable Excel sheets.</h1>
+          <p class="hero-copy">
+            Upload a document, review the extracted grid, correct the structure,
+            and export a clean workbook.
+          </p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span class="stat-label">Input</span>
+            <strong>PDF, image, CSV, XLSX</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Output</span>
+            <strong>Formatted Excel workbook</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel upload-panel">
+        <form id="upload-form" class="upload-form">
+          <label class="file-picker">
+            <span>Select a source file</span>
+            <input
+              id="file-input"
+              type="file"
+              accept=".pdf,.png,.jpg,.jpeg,.bmp,.tif,.tiff,.webp,.csv,.tsv,.xlsx,.xls"
+            />
+          </label>
+          <button id="upload-button" class="button primary" type="submit">Convert to Grid</button>
+          <button id="save-button" class="button" type="button" disabled>Save edits</button>
+          <button id="export-button" class="button accent" type="button" disabled>Export .xlsx</button>
+        </form>
+        <p id="status-message" class="status-message">Upload a file to begin.</p>
+      </section>
+
+      <section class="dashboard">
+        <article class="panel summary-panel">
+          <div class="panel-heading">
+            <p class="eyebrow">Session</p>
+            <h2>Conversion summary</h2>
+          </div>
+          <dl id="summary-grid" class="summary-grid">
+            <div>
+              <dt>Source</dt>
+              <dd>None</dd>
+            </div>
+            <div>
+              <dt>Mode</dt>
+              <dd>Waiting</dd>
+            </div>
+            <div>
+              <dt>Sheets</dt>
+              <dd>0</dd>
+            </div>
+            <div>
+              <dt>OCR</dt>
+              <dd>Unknown</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="panel notes-panel">
+          <div class="panel-heading">
+            <p class="eyebrow">Notes</p>
+            <h2>Extraction details</h2>
+          </div>
+          <ul id="notes-list" class="notes-list">
+            <li>No conversion notes yet.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="panel workbook-panel">
+        <div class="workbook-header">
+          <div>
+            <p class="eyebrow">Workbook</p>
+            <h2>Editable review grid</h2>
+          </div>
+          <div class="workbook-actions">
+            <button id="add-row-button" class="button subtle" type="button" disabled>Add row</button>
+            <button id="add-column-button" class="button subtle" type="button" disabled>Add column</button>
+          </div>
+        </div>
+
+        <div id="sheet-tabs" class="sheet-tabs"></div>
+
+        <div id="grid-wrapper" class="grid-wrapper">
+          <div class="empty-state">
+            <h3>No sheet loaded</h3>
+            <p>The extracted grid will appear here after upload.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
